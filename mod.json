@@ -1,0 +1,9 @@
+{
+    "geode": "6.2.0",
+    "gd": { "android": "2.2091", "win": "2.2091" },
+    "id": "me.autodeco",
+    "name": "Auto Deco",
+    "version": "v1.0.0",
+    "developer": "me",
+    "description": "Auto decoration for selected blocks"
+}
